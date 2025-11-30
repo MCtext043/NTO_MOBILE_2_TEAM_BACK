@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.20.xsd">
+
+    <changeSet id="004-insert-employees" author="system">
+        <insert tableName="employees">
+            <column name="id" valueNumeric="1"/>
+            <column name="name" value="Ivanov Ivan"/>
+            <column name="code" value="1111"/>
+            <column name="photo_url" value="https://catalog-cdn.detmir.st/media/2fe02057f9915e72a378795d32c79ea9.jpeg"/>
+        </insert>
+        <insert tableName="employees">
+            <column name="id" valueNumeric="2"/>
+            <column name="name" value="Petrov Petr"/>
+            <column name="code" value="2222"/>
+            <column name="photo_url" value="https://catalog-cdn.detmir.st/media/2fe02057f9915e72a378795d32c79ea9.jpeg"/>
+        </insert>
+        <insert tableName="employees">
+            <column name="id" valueNumeric="3"/>
+            <column name="name" value="Kozlov Oleg"/>
+            <column name="code" value="3333"/>
+            <column name="photo_url" value="https://catalog-cdn.detmir.st/media/2fe02057f9915e72a378795d32c79ea9.jpeg"/>
+        </insert>
+        <insert tableName="employees">
+            <column name="id" valueNumeric="4"/>
+            <column name="name" value="Smirnova Anna"/>
+            <column name="code" value="4444"/>
+            <column name="photo_url" value="https://catalog-cdn.detmir.st/media/2fe02057f9915e72a378795d32c79ea9.jpeg"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="005-insert-places" author="system">
+        <insert tableName="places">
+            <column name="id" valueNumeric="1"/>
+            <column name="place_name" value="K-19"/>
+        </insert>
+        <insert tableName="places">
+            <column name="id" valueNumeric="2"/>
+            <column name="place_name" value="M-16"/>
+        </insert>
+        <insert tableName="places">
+            <column name="id" valueNumeric="3"/>
+            <column name="place_name" value="T-1"/>
+        </insert>
+    </changeSet>
+
+    <changeSet id="006-insert-bookings" author="system">
+        <insert tableName="bookings">
+            <column name="id" valueNumeric="1"/>
+            <column name="date" valueDate="2025-11-08"/>
+            <column name="place_id" valueNumeric="1"/>
+            <column name="employee_id" valueNumeric="1"/>
+        </insert>
+        <insert tableName="bookings">
+            <column name="id" valueNumeric="2"/>
+            <column name="date" valueDate="2025-11-10"/>
+            <column name="place_id" valueNumeric="2"/>
+            <column name="employee_id" valueNumeric="2"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>
+
